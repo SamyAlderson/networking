@@ -1,0 +1,86 @@
+# .gitignore
+
+# Ignore zig intermediate files
+zig-cache/
+
+# Ignore library object files
+lib/
+
+# Ignore build artifacts
+build/
+
+# Ignore test output
+test-output/
+
+# Ignore zig test run output
+zig-test/
+
+# Ignore IDE meta files
+.idea/
+.vscode/
+
+# Ignore logs
+logs/
+
+# Ignore node_modules
+node_modules/
+
+# Ignore pyc files
+__pycache__/
+
+# Ignore IDE and editor temp files
+*.tmp
+*.swp
+*.swo
+*.sdf
+*.tdb
+
+# Ignore generated stuff
+*.o
+*.lo
+
+# Ignore IDE specific files
+*.iml
+*.ipr
+*.iws
+
+# Ignore some IDE generated files
+.project
+.settings/
+
+# Ignore node and yarn stuff
+node_modules/
+yarn.lock
+yarn-error.log
+yarn-integrity.json
+
+# Ignore test runner output
+test-results/
+
+# Ignore test runner cache
+test-runner/
+
+# Ignore generated files
+*.zig.o
+*.zig.lo
+
+# Ignore some specific files
+*.tmp
+*.swp
+*.swo
+
+# Ignore some other stuff
+.DS_Store
+Thumbs.db
+
+# Ignore some other IDE and editor files
+*.iml
+*.ipr
+*.iws
+
+# Ignore some other generated files
+*.tmp
+*.swp
+*.swo
+*.sdf
+*.tdb
